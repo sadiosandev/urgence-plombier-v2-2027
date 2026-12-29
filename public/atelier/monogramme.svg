@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+<title>Montpellier — Urgence Dépannage</title>
+<rect width="72" height="72" rx="19" fill="#082851"/>
+<path d="M12 53V22a6 6 0 0 1 10-4l14 15 14-15a6 6 0 0 1 10 4v31H49V35L36 49 23 35v18Z" fill="#fff"/>
+<path d="M7 51h21v7H7zm37 0h21v7H44z" fill="#60cdff"/>
+<path fill="#ffb53d" d="m36 8 2.7 6.3L45 17l-6.3 2.7L36 26l-2.7-6.3L27 17l6.3-2.7z"/>
+<circle cx="36" cy="57" r="5" fill="#ffb53d"/></svg>

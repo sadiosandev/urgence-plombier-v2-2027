@@ -1,0 +1,564 @@
+{
+  "plombier-lunel": {
+    "nom": "Lunel",
+    "loc": "à Lunel",
+    "urls": [
+      "plombier-lunel",
+      "serrurier-a-lunel"
+    ],
+    "home": "Entre la gare et le centre de Lunel, le numéro sur rue peut desservir plusieurs logements. Pour un dépannage dans une cour intérieure, précisez la porte et le niveau concernés.",
+    "plomberie": "Une tache apparaît sous la salle de bains ? Notez si elle s’étend après la douche ou pendant le remplissage de la baignoire. Dans un logement superposé, une photo du plafond inférieur complète celle du receveur.",
+    "serrurerie": "La clé du hall tourne mais pas celle du logement ? Indiquez si une seule clé dessert les deux accès. Le remplacement du cylindre privatif peut nécessiter de conserver la compatibilité avec l’entrée commune.",
+    "chauffage": "La chaudière démarre sans chauffer l’étage ? Relevez les pièces encore chaudes au rez-de-chaussée. Ce contraste aide à cibler la circulation dans la branche qui dessert le haut de la maison.",
+    "titres": {
+      "plomberie": "Recherche de fuite",
+      "serrurerie": "Clé du logement",
+      "chauffage": "Chauffage à l’étage"
+    }
+  },
+  "plombier-a-castries": {
+    "nom": "Castries",
+    "loc": "à Castries",
+    "urls": [
+      "plombier-a-castries",
+      "serrurier-a-castries"
+    ],
+    "home": "Dans le village de Castries, un accès par une cour ou un porche change le point de rendez-vous. Pour un chantier près du château, indiquez l’entrée utilisable avec le matériel.",
+    "plomberie": "La facture d’eau grimpe sans trace dans la maison ? Précisez où se situent le compteur et la première vanne intérieure, et si une canalisation traverse la cour. Le plombier pourra distinguer le parcours enterré du réseau intérieur.",
+    "serrurerie": "Le portail ferme, mais le portillon ne tient plus ? Une photo de profil du battant et du poteau aide à voir si le verrou manque sa gâche. Donnez aussi la largeur du montant avant de commander un boîtier.",
+    "chauffage": "Une partie ancienne et une extension chauffent différemment ? Précisez si les deux espaces ont le même thermostat et le même type d’émetteurs. Le réglage d’un circuit peut expliquer l’écart.",
+    "titres": {
+      "plomberie": "Canalisation enterrée",
+      "serrurerie": "Verrou de portillon",
+      "chauffage": "Circuits et extension"
+    }
+  },
+  "plombier-a-cap-d-agde": {
+    "nom": "Cap d’Agde",
+    "loc": "au Cap d’Agde",
+    "urls": [
+      "plombier-a-cap-d-agde",
+      "serrurier-a-cap-d-agde"
+    ],
+    "home": "Au Cap d’Agde, une intervention entre deux locations se prépare avec le nom de la résidence, le bâtiment et le créneau de remise des clés. Indiquez si l’agence doit valider le devis.",
+    "plomberie": "Le chauffe-eau fuit à la remise en location ? Situez les gouttes sous le ballon, au niveau d’un raccord ou autour du capot. Précisez si elles apparaissent pendant la chauffe ou aussi après plusieurs heures d’arrêt.",
+    "serrurerie": "Le voyageur a rendu un jeu de clés incomplet ? Distinguez la clé du studio, celle du local et le badge d’accès. Pour le devis de remplacement, comptez les doubles nécessaires au propriétaire et à la conciergerie.",
+    "chauffage": "Le studio reste froid après une longue absence ? Relevez le mode de chaque convecteur et celui de la commande centrale. Indiquez si un seul appareil reste en veille malgré la fin du programme d’absence.",
+    "titres": {
+      "plomberie": "Fuite sur ballon",
+      "serrurerie": "Clés de location",
+      "chauffage": "Convecteurs"
+    }
+  },
+  "plombier-a-aigues-mortes": {
+    "nom": "Aigues-Mortes",
+    "loc": "à Aigues-Mortes",
+    "urls": [
+      "plombier-a-aigues-mortes",
+      "serrurier-a-aigues-mortes"
+    ],
+    "home": "À Aigues-Mortes, précisez si le logement se situe à l’intérieur ou à l’extérieur des remparts. Pour une adresse intra-muros, la porte d’accès la plus proche aide à organiser le transport des outils.",
+    "plomberie": "Une évacuation refoule dans une cour intérieure ? Repérez si l’eau remonte aussi dans la douche ou uniquement par le regard extérieur. La distance entre la rue et la cour aide à prévoir la longueur du matériel de débouchage.",
+    "serrurerie": "La porte en bois frotte avant de se verrouiller ? Dites si le battant touche le seuil ou si seule la clé résiste. Une vue de la ferrure intérieure aide à préparer une réparation adaptée à une serrure en applique.",
+    "chauffage": "Comment remplacer un radiateur dans une maison de ville ? Donnez sa largeur, la position des tuyaux et les dimensions du passage le plus étroit. Ces mesures comptent pour la dépose comme pour la livraison.",
+    "titres": {
+      "plomberie": "Débouchage de cour",
+      "serrurerie": "Porte en bois",
+      "chauffage": "Pose de radiateur"
+    }
+  },
+  "plombier-a-assas": {
+    "nom": "Assas",
+    "loc": "à Assas",
+    "urls": [
+      "plombier-a-assas",
+      "serrurier-a-assas"
+    ],
+    "home": "Pour une maison à Assas en retrait d’un chemin, indiquez le nom de la voie et le repère visible au portail. Si la panne se situe dans une dépendance, précisez son accès séparé.",
+    "plomberie": "Une fuite entre la maison et le jardin ? Signalez les points alimentés après le compteur, notamment l’arrosage et la dépendance. Le contrôle branche par branche permet de délimiter la recherche avant d’ouvrir le sol.",
+    "serrurerie": "La clé de la dépendance a cassé dans le barillet ? Dites si un morceau dépasse encore et si une seconde entrée donne accès à la face intérieure. L’extraction peut suffire lorsque le cylindre est intact.",
+    "chauffage": "Le bureau aménagé dans une annexe reste froid ? Indiquez s’il dépend du générateur principal ou d’un radiateur autonome. La longueur de la liaison et son trajet extérieur sont utiles pour examiner les pertes de chaleur.",
+    "titres": {
+      "plomberie": "Fuite au jardin",
+      "serrurerie": "Clé cassée",
+      "chauffage": "Chauffage d’annexe"
+    }
+  },
+  "plombier-a-baillargues": {
+    "nom": "Baillargues",
+    "loc": "à Baillargues",
+    "urls": [
+      "plombier-a-baillargues",
+      "serrurier-a-baillargues"
+    ],
+    "home": "À Baillargues, distinguez une intervention au domicile d’un rendez-vous dans un local professionnel près de la gare. Pour ce dernier, donnez le nom de l’enseigne et la personne qui autorise les travaux.",
+    "plomberie": "Les sanitaires d’un local se bouchent à plusieurs endroits ? Donnez le nombre de WC condamnés et indiquez si un lavabo reste utilisable. Ce bilan permet de chercher sur un branchement isolé ou sur le collecteur.",
+    "serrurerie": "Une clé de bureau a disparu avec le trousseau général ? Identifiez les portes ouvertes par cette clé et celles qui gardent un accès indépendant. Le serrurier peut ainsi chiffrer le périmètre du remplacement.",
+    "chauffage": "Les bureaux sont froids à l’ouverture puis surchauffés le soir ? Comparez les horaires de présence avec les plages programmées. Un décalage de l’horloge peut déplacer tout le cycle de chauffe.",
+    "titres": {
+      "plomberie": "WC et collecteurs",
+      "serrurerie": "Clés de bureau",
+      "chauffage": "Programmation"
+    }
+  },
+  "plombier-a-carnon": {
+    "nom": "Carnon",
+    "loc": "à Carnon",
+    "urls": [
+      "plombier-a-carnon",
+      "serrurier-a-carnon"
+    ],
+    "home": "À Carnon, précisez le côté du port ou le secteur de plage, puis le nom de la résidence. Pour un appartement donnant sur les quais, l’entrée sur rue peut être à l’opposé de la terrasse.",
+    "plomberie": "La douche s’écoule mal après les retours de plage ? Précisez si le débit ralentit dès les premières secondes ou après plusieurs minutes. Un bouchon au niveau de la bonde et une conduite encombrée plus loin ne se traitent pas de la même façon.",
+    "serrurerie": "La serrure d’une baie côté mer résiste ? Décrivez la course de la poignée et dites si le crochet rejoint encore le montant. Une photo du chant permet d’identifier la fermeture du coulissant.",
+    "chauffage": "Une pièce exposée au vent peine à atteindre la consigne ? Notez la température près du thermostat et dans la pièce concernée à la même heure. Le diagnostic pourra distinguer la commande de l’appareil et la répartition de chaleur.",
+    "titres": {
+      "plomberie": "Évacuation de douche",
+      "serrurerie": "Baie coulissante",
+      "chauffage": "Régulation"
+    }
+  },
+  "plombier-a-clapiers": {
+    "nom": "Clapiers",
+    "loc": "à Clapiers",
+    "urls": [
+      "plombier-a-clapiers",
+      "serrurier-a-clapiers"
+    ],
+    "home": "Pour un dépannage à Clapiers dans un logement en pente, précisez le niveau accessible depuis la rue. Un garage en contrebas et une entrée à l’étage ne donnent pas le même accès aux équipements.",
+    "plomberie": "Le garage se remplit d’eau quand la machine vidange ? Indiquez si l’eau ressort du tube de la machine ou d’un siphon de sol. Le plombier pourra vérifier la pente et le point de raccordement avant de déboucher.",
+    "serrurerie": "La liaison entre le garage et le logement est bloquée ? Distinguez la porte de communication de la porte basculante extérieure. Indiquez quel côté reste accessible et si la clé tourne encore.",
+    "chauffage": "Le rez-de-jardin est plus froid que les chambres ? Identifiez la pièce où se trouve la sonde et l’heure à laquelle le chauffage se coupe. Une zone déjà chaude peut interrompre la demande des autres niveaux.",
+    "titres": {
+      "plomberie": "Vidange et garage",
+      "serrurerie": "Porte de garage",
+      "chauffage": "Réglage par niveau"
+    }
+  },
+  "plombier-a-clermont-l-herault": {
+    "nom": "Clermont-l’Hérault",
+    "loc": "à Clermont-l’Hérault",
+    "urls": [
+      "plombier-a-clermont-l-herault",
+      "serrurier-a-clermont-l-herault"
+    ],
+    "home": "À Clermont-l’Hérault, pour un commerce avec logement au-dessus, indiquez si l’accès passe par la boutique ou une cage d’escalier indépendante. Précisez les horaires où les deux espaces sont accessibles.",
+    "plomberie": "Une auréole se forme au plafond de la boutique ? Repérez ce qui se trouve juste au-dessus et le moment où la trace évolue. L’accès aux deux niveaux évite de limiter la recherche au point où l’eau ressort.",
+    "serrurerie": "Une porte vitrée de commerce ne ferme plus en fin de journée ? Indiquez si le verrou se loge dans le sol ou dans le montant latéral. Une vue du profil métallique aide à identifier le mécanisme étroit.",
+    "chauffage": "Le commerce chauffe mais le logement reste sans chauffage ? Précisez si les deux locaux partagent une chaudière ou disposent de compteurs indépendants. Le repérage des commandes évite de perturber la zone encore en service.",
+    "titres": {
+      "plomberie": "Infiltration en plafond",
+      "serrurerie": "Porte vitrée",
+      "chauffage": "Chauffage mixte"
+    }
+  },
+  "plombier-a-fabregues": {
+    "nom": "Fabrègues",
+    "loc": "à Fabrègues",
+    "urls": [
+      "plombier-a-fabregues",
+      "serrurier-a-fabregues"
+    ],
+    "home": "À Fabrègues, un portail commun peut desservir plusieurs maisons. Donnez le numéro du lot et précisez si le point à réparer se trouve côté rue ou derrière le logement.",
+    "plomberie": "Le robinet extérieur goutte même fermé ? Une photo montrant la sortie du mur et le raccord du tuyau aide à distinguer un défaut du nez de robinet d’une fuite sur l’alimentation encastrée.",
+    "serrurerie": "Le verrou du portail ne rejoint plus sa butée ? Précisez si les deux vantaux sont alignés et si la serrure se commande aussi électriquement. Le diagnostic doit tenir compte du mouvement du portail.",
+    "chauffage": "Une pompe à chaleur fonctionne mais les radiateurs restent tièdes ? Signalez si le phénomène concerne aussi le ballon d’eau chaude et relevez le message de l’unité intérieure. Ces éléments orientent le contrôle du circuit d’eau.",
+    "titres": {
+      "plomberie": "Robinet extérieur",
+      "serrurerie": "Fermeture de portail",
+      "chauffage": "Pompe à chaleur"
+    }
+  },
+  "plombier-a-frontignan": {
+    "nom": "Frontignan",
+    "loc": "à Frontignan",
+    "urls": [
+      "plombier-a-frontignan",
+      "serrurier-a-frontignan"
+    ],
+    "home": "À Frontignan, précisez dès le départ s’il s’agit de Frontignan-Plage, de La Peyrade ou du centre. Pour un accès par une voie privée, ajoutez le numéro du portail.",
+    "plomberie": "Le rinçage extérieur provoque une flaque près de la façade ? Dites si elle apparaît seulement lorsque le flexible est branché. Une fuite sur le raccord amovible ne nécessite pas les mêmes pièces qu’une canalisation fendue dans le mur.",
+    "serrurerie": "Le cadenas ou la serrure du cabanon est grippé ? Identifiez le support, bois ou métal, et le type de fermeture. Une photo prise de face permet de prévoir une pièce compatible avec les fixations existantes.",
+    "chauffage": "Le chauffage disjoncte à la remise en service ? Indiquez quels appareils étaient en demande et si la coupure concerne seulement le chauffage. L’intervenant pourra déterminer si un contrôle électrique doit précéder la réparation.",
+    "titres": {
+      "plomberie": "Fuite en façade",
+      "serrurerie": "Serrure de cabanon",
+      "chauffage": "Remise en service"
+    }
+  },
+  "plombier-a-la-grande-motte": {
+    "nom": "La Grande-Motte",
+    "loc": "à La Grande-Motte",
+    "urls": [
+      "plombier-a-la-grande-motte",
+      "serrurier-a-la-grande-motte"
+    ],
+    "home": "À La Grande-Motte, donnez le secteur, par exemple le Couchant ou le Point Zéro, puis le nom de la résidence et son entrée. Un numéro d’appartement seul ne permet pas toujours de trouver le bon escalier.",
+    "plomberie": "Une trace d’eau apparaît dans la gaine de la cuisine ? Indiquez si elle suit une colonne verticale ou si elle part du compteur individuel. La présence du gardien peut faciliter l’accès à la partie commune.",
+    "serrurerie": "La porte du studio s’est refermée avec le trousseau à l’intérieur ? Précisez si la clé est engagée côté logement et si la poignée extérieure est fixe. Organisez aussi l’accès au hall pour éviter un second blocage.",
+    "chauffage": "Un radiateur collectif reste froid alors que les voisins ont du chauffage ? Donnez l’étage et précisez si les autres radiateurs de l’appartement sont chauds. Cette comparaison aide à situer la panne sur l’émetteur ou la colonne.",
+    "titres": {
+      "plomberie": "Fuite en gaine",
+      "serrurerie": "Ouverture de studio",
+      "chauffage": "Radiateur collectif"
+    }
+  },
+  "plombier-a-lattes": {
+    "nom": "Lattes",
+    "loc": "à Lattes",
+    "urls": [
+      "plombier-a-lattes",
+      "serrurier-a-lattes"
+    ],
+    "home": "Pour un dépannage à Lattes, commencez par préciser Port Ariane, Maurin, Boirargues ou le centre. Si l’entrée donne sur un cheminement piéton, indiquez la rue de dépose du matériel.",
+    "plomberie": "Le lave-vaisselle fait remonter l’eau dans l’évier ? Décrivez le raccordement sous le plan de travail et dites si le phénomène existe aussi lors d’une vidange manuelle de la cuve. Les deux appareils peuvent partager une évacuation engorgée.",
+    "serrurerie": "La serrure du box de stationnement est bloquée ? Précisez si l’accès au parking reste possible et si le box possède une poignée centrale ou un verrou latéral. Une photo de la poignée aide à préparer l’ouverture.",
+    "chauffage": "Le plancher chauffant laisse une zone froide ? Repérez la pièce et les limites de la surface concernée. Indiquez si les autres zones répondent aux thermostats pour guider le contrôle des boucles du collecteur.",
+    "titres": {
+      "plomberie": "Évier et lave-vaisselle",
+      "serrurerie": "Ouverture de box",
+      "chauffage": "Plancher chauffant"
+    }
+  },
+  "plombier-a-laverune": {
+    "nom": "Lavérune",
+    "loc": "à Lavérune",
+    "urls": [
+      "plombier-a-laverune",
+      "serrurier-a-laverune"
+    ],
+    "home": "À Lavérune, pour une maison divisée en plusieurs logements, précisez l’entrée, la cour et le nom du logement concerné. Signalez si les équipements restent accessibles uniquement depuis un autre lot.",
+    "plomberie": "Un compteur commun tourne sans consommation apparente ? Recensez les logements alimentés et les vannes individuelles accessibles. Le plombier pourra organiser une recherche séparée avec les occupants au lieu de couper tout l’immeuble sans préparation.",
+    "serrurerie": "Le verrou d’une porte ancienne n’a plus sa clé ? Une photo du coffre posé à l’intérieur et de l’entrée de clé permet de comparer les dimensions. Précisez si les ferrures doivent être conservées.",
+    "chauffage": "Des radiateurs en fonte chauffent de manière irrégulière ? Indiquez si le défaut a commencé après des travaux ou une remise en eau. La chronologie aide à distinguer une modification de débit d’un encrassement progressif.",
+    "titres": {
+      "plomberie": "Compteur commun",
+      "serrurerie": "Serrure ancienne",
+      "chauffage": "Radiateurs en fonte"
+    }
+  },
+  "plombier-a-le-cres": {
+    "nom": "Le Crès",
+    "loc": "au Crès",
+    "urls": [
+      "plombier-a-le-cres",
+      "serrurier-a-le-cres"
+    ],
+    "home": "Au Crès, précisez si le rendez-vous se fait côté lac, dans le centre ou à une entrée de résidence. Pour un duplex, indiquez à quel niveau se trouve le point de panne.",
+    "plomberie": "Une baisse de pression touche uniquement la salle d’eau du haut ? Comparez eau chaude et eau froide au lavabo et à la douche. Si un seul mitigeur est concerné, le contrôle peut commencer sur cet appareil.",
+    "serrurerie": "La poignée descend dans le vide ? Dites si elle revient en position horizontale et si le même défaut existe des deux côtés. Le carré ou le mécanisme de rappel peut être en cause même si la clé fonctionne.",
+    "chauffage": "La pression de la chaudière baisse régulièrement ? Notez les valeurs affichées à froid puis en chauffe, avec les dates. Une variation liée à la température et une perte continue appellent des vérifications différentes.",
+    "titres": {
+      "plomberie": "Pression d’eau",
+      "serrurerie": "Poignée bloquée",
+      "chauffage": "Pression chaudière"
+    }
+  },
+  "plombier-au-grau-du-roi": {
+    "nom": "Le Grau-du-Roi",
+    "loc": "au Grau-du-Roi",
+    "urls": [
+      "plombier-au-grau-du-roi",
+      "serrurier-au-grau-du-roi"
+    ],
+    "home": "Au Grau-du-Roi, indiquez la rive et le nom du quai ou de la rue. Si le logement se trouve à Port Camargue, précisez aussi la marina et le numéro de l’accès terrestre.",
+    "plomberie": "L’évier d’une petite cuisine déborde lorsque la plonge se vide ? Indiquez si plusieurs bacs partagent le même siphon et si l’eau remonte par le plus bas. La configuration du meuble conditionne l’accès au bouchon.",
+    "serrurerie": "Une location doit être sécurisée avant la prochaine arrivée ? Précisez si une clé a été perdue ou si la serrure porte des traces de dégradation. L’ouverture seule et la remise en sécurité sont deux prestations distinctes.",
+    "chauffage": "Le chauffage d’appoint prend le relais en permanence ? Notez le mode affiché par la régulation et depuis quand la consommation a changé. Précisez si le défaut suit une période d’inoccupation du logement.",
+    "titres": {
+      "plomberie": "Évier de cuisine",
+      "serrurerie": "Sécurisation",
+      "chauffage": "Chauffage d’appoint"
+    }
+  },
+  "plombier-a-marseillan": {
+    "nom": "Marseillan",
+    "loc": "à Marseillan",
+    "urls": [
+      "plombier-a-marseillan",
+      "serrurier-a-marseillan"
+    ],
+    "home": "À Marseillan, distinguez le village, le port sur l’étang et Marseillan-Plage. En cas d’absence du propriétaire, indiquez qui détient les clés et peut montrer la panne.",
+    "plomberie": "Un ballon d’eau chaude se vide très vite après l’arrivée des occupants ? Donnez sa capacité, la durée de remise en chauffe et le nombre de douches avant la baisse de température. Le besoin réel peut différer de celui de la saison précédente.",
+    "serrurerie": "La clé de la maison de vacances est restée chez le propriétaire ? Vérifiez qui peut présenter les justificatifs d’occupation sur place. Une ouverture et la fourniture d’un nouveau jeu de clés ne répondent pas à la même demande.",
+    "chauffage": "Un thermostat à distance annonce une température qui ne correspond pas au logement ? Relevez l’heure de sa dernière synchronisation et l’affichage de la commande murale. Le problème peut relever de la liaison plutôt que de l’appareil.",
+    "titres": {
+      "plomberie": "Eau chaude sanitaire",
+      "serrurerie": "Ouverture de maison",
+      "chauffage": "Thermostat à distance"
+    }
+  },
+  "plombier-a-mauguio-1": {
+    "nom": "Mauguio",
+    "loc": "à Mauguio",
+    "urls": [
+      "plombier-a-mauguio-1",
+      "serrurier-a-mauguio"
+    ],
+    "home": "À Mauguio, précisez si l’adresse concerne le centre de la commune ou Carnon. Pour un local à plusieurs entrées, donnez le nom visible sur la façade où l’artisan doit se présenter.",
+    "plomberie": "La cuve des WC se remplit par intermittence sans être utilisée ? Précisez si un filet d’eau apparaît dans la cuvette ou si le réservoir déborde par le trop-plein. Cela oriente le choix entre joint de chasse et robinet flotteur.",
+    "serrurerie": "La serrure de l’entrée ferme seulement en soulevant fortement la poignée ? Indiquez si la résistance est récente et si tous les points se déplacent ensemble. Une photo de la tranche aide à reconnaître la crémone.",
+    "chauffage": "L’eau chaude fonctionne mais les radiateurs ne démarrent plus ? Relevez le mode saisonnier de la chaudière et la consigne du thermostat. Indiquez si le défaut reste identique en début de matinée et le soir.",
+    "titres": {
+      "plomberie": "Mécanisme WC",
+      "serrurerie": "Crémone multipoints",
+      "chauffage": "Panne de chauffage"
+    }
+  },
+  "plombier-a-montpellier": {
+    "nom": "Montpellier",
+    "loc": "à Montpellier",
+    "urls": [
+      "plombier-a-montpellier",
+      "serrurier-a-montpellier",
+      "montpellier"
+    ],
+    "home": "À Montpellier, indiquez le quartier et l’entrée accessible depuis la rue. Dans l’Écusson, précisez le point de dépose le plus proche. À Port Marianne, ajoutez le bâtiment et l’étage.",
+    "plomberie": "Une fuite traverse le plafond de votre appartement ? Indiquez quelle pièce se trouve au-dessus et si le voisin du dessus peut être présent. Une recherche sur deux niveaux aide à distinguer une évacuation privative d’une colonne d’immeuble.",
+    "serrurerie": "Une porte claquée dans l’Écusson ou une serrure multipoints bloquée à Port Marianne ? Précisez si la clé a fait un tour complet avant de se coincer. Le serrurier pourra distinguer l’ouverture du demi-tour d’un problème de verrouillage.",
+    "chauffage": "Votre appartement est froid alors que le chauffage collectif fonctionne ? Vérifiez si le défaut se limite au logement ou touche plusieurs étages. Précisez si le local technique est accessible par le syndic.",
+    "titres": {
+      "plomberie": "Urgence fuite 24h/24",
+      "serrurerie": "Ouverture 24h/24",
+      "chauffage": "Chauffage collectif"
+    }
+  },
+  "plombier-a-montpellier-beaux-arts": {
+    "nom": "Montpellier – Beaux-Arts",
+    "loc": "à Montpellier – Beaux-Arts",
+    "urls": [
+      "plombier-a-montpellier-beaux-arts",
+      "serrurier-a-montpellier-beaux-arts"
+    ],
+    "home": "Aux Beaux-Arts, précisez si l’entrée se trouve sur la place, dans une rue voisine ou en fond de cour. Pour un atelier attenant au logement, indiquez le point d’eau ou la porte qui pose problème.",
+    "plomberie": "Le bac de l’atelier se vide lentement ? Précisez les matières habituellement rincées et si l’évacuation rejoint celle de la cuisine. Un dépôt dans le siphon et un bouchon au-delà du raccord nécessitent des accès différents.",
+    "serrurerie": "Le rideau de la boutique est ouvert mais la porte arrière reste verrouillée ? Précisez le type de verrou intérieur et les possibilités d’accès depuis le commerce. L’ouverture peut être organisée sans immobiliser l’entrée principale.",
+    "chauffage": "Un atelier en rez-de-chaussée reste froid malgré un logement chaud au-dessus ? Indiquez la hauteur sous plafond et la position de la commande. Deux espaces de volumes différents peuvent avoir besoin de réglages séparés.",
+    "titres": {
+      "plomberie": "Siphon d’atelier",
+      "serrurerie": "Porte de boutique",
+      "chauffage": "Chauffage d’atelier"
+    }
+  },
+  "plombier-a-montpellier-centre-ville": {
+    "nom": "Montpellier – Centre-ville",
+    "loc": "à Montpellier – Centre-ville",
+    "urls": [
+      "plombier-a-montpellier-centre-ville",
+      "serrurier-a-montpellier-centre-ville"
+    ],
+    "home": "Dans le centre historique de Montpellier, une adresse peut donner sur une rue piétonne. Précisez le nom du passage, la proximité d’une place et le nombre d’étages à parcourir avec le matériel.",
+    "plomberie": "Un WC compact ou un broyeur est en panne ? Indiquez la référence visible et dites si l’appareil émet un bruit après utilisation. Un broyeur bloqué et une évacuation gravitaire obstruée ne demandent pas le même outillage.",
+    "serrurerie": "La clé tourne dans une serrure en applique sans libérer la porte ? Précisez si la porte possède aussi un verrou séparé en hauteur. Dans une cage d’escalier étroite, une photo d’ensemble aide à prévoir l’espace de travail.",
+    "chauffage": "Un chauffe-eau mural est installé dans un placard étroit ? Indiquez les dimensions de la façade et l’espace disponible en dessous. Le passage dans l’escalier compte aussi si le diagnostic conduit à un remplacement.",
+    "titres": {
+      "plomberie": "Dépannage WC",
+      "serrurerie": "Verrou en applique",
+      "chauffage": "Appareil mural"
+    }
+  },
+  "plombier-a-montpellier-arceaux": {
+    "nom": "Montpellier – Arceaux",
+    "loc": "à Montpellier – Arceaux",
+    "urls": [
+      "plombier-a-montpellier-arceaux",
+      "serrurier-a-montpellier-arceaux"
+    ],
+    "home": "Aux Arceaux, indiquez de quel côté de l’aqueduc se trouve l’entrée et si le logement est accessible depuis une impasse. Un garage donnant sur une autre rue peut être un meilleur point de rendez-vous.",
+    "plomberie": "Une canalisation fuit dans la cave ? Décrivez le trajet visible du tuyau et indiquez s’il dessert aussi les étages. Si plusieurs caves sont traversées, prévoyez l’accès aux compartiments concernés pour localiser la fuite.",
+    "serrurerie": "Le verrou de cave ne tient plus dans le bâti ? Une photo de la zone d’ancrage permet de distinguer une gâche arrachée d’un pêne cassé. Le renforcement du support peut faire partie de la réparation.",
+    "chauffage": "La chaudière se trouve au sous-sol et les derniers radiateurs chauffent mal ? Indiquez le nombre de niveaux et l’ordre des pièces touchées. Le contrôle porte notamment sur la distribution entre le départ et le retour.",
+    "titres": {
+      "plomberie": "Fuite en cave",
+      "serrurerie": "Verrou de cave",
+      "chauffage": "Distribution de chaleur"
+    }
+  },
+  "plombier-a-montpellier-port-marianne": {
+    "nom": "Montpellier – Port Marianne",
+    "loc": "à Montpellier – Port Marianne",
+    "urls": [
+      "plombier-a-montpellier-port-marianne",
+      "serrurier-a-montpellier-port-marianne"
+    ],
+    "home": "À Port Marianne, indiquez le nom de la résidence, la lettre du bâtiment et l’accès depuis la rue ou le parvis. Pour une intervention dans les parties communes, précisez le contact du gestionnaire.",
+    "plomberie": "Une chasse encastrée coule derrière la cloison ? Photographiez la plaque de commande et précisez si le bruit de remplissage s’arrête. Le mécanisme peut être accessible par cette ouverture, sans dépose du parement.",
+    "serrurerie": "Le badge ouvre le hall mais la serrure de l’appartement ne répond plus ? Distinguez clairement le contrôle d’accès collectif du cylindre privatif. Signalez si la clé est protégée par une carte de propriété.",
+    "chauffage": "Le boîtier mural fonctionne mais le logement ne chauffe pas ? Relevez la consigne et le symbole de demande de chaleur. Si la résidence dispose d’un réseau collectif, le gestionnaire peut confirmer la mise en service du bâtiment.",
+    "titres": {
+      "plomberie": "WC suspendu",
+      "serrurerie": "Cylindre de porte",
+      "chauffage": "Commande murale"
+    }
+  },
+  "plombier-a-montpellier-boutonnet": {
+    "nom": "Montpellier – Boutonnet",
+    "loc": "à Montpellier – Boutonnet",
+    "urls": [
+      "plombier-a-montpellier-boutonnet",
+      "serrurier-a-montpellier-boutonnet"
+    ],
+    "home": "À Boutonnet, pour un studio ou une chambre en colocation, donnez le nom qui figure sur l’interphone et précisez les pièces partagées. Si vous êtes absent, désignez l’occupant qui pourra ouvrir.",
+    "plomberie": "L’évier commun reste bouché après plusieurs tentatives ? Demandez aux colocataires quels produits ont déjà été versés et à quel moment. Transmettez cette information avant toute intervention sur le siphon.",
+    "serrurerie": "Une chambre est fermée alors que le reste du logement reste accessible ? Indiquez si la porte utilise une clé plate, une clé à gorge ou un bouton de condamnation. Cela permet de préparer une intervention limitée à la porte intérieure.",
+    "chauffage": "Une seule chambre est surchauffée malgré un réglage bas ? Précisez si le radiateur reste chaud en continu ou seulement au démarrage du chauffage. La tête thermostatique et le corps du robinet peuvent être contrôlés séparément.",
+    "titres": {
+      "plomberie": "Évier partagé",
+      "serrurerie": "Porte intérieure",
+      "chauffage": "Robinet thermostatique"
+    }
+  },
+  "plombier-a-palavas-les-flots": {
+    "nom": "Palavas-les-Flots",
+    "loc": "à Palavas-les-Flots",
+    "urls": [
+      "plombier-a-palavas-les-flots",
+      "serrurier-a-palavas-les-flots"
+    ],
+    "home": "À Palavas-les-Flots, indiquez la rive du canal et le côté de la résidence où se trouve l’entrée. Pour un logement au-dessus d’un restaurant, précisez l’accès indépendant aux étages.",
+    "plomberie": "Un écoulement apparaît sous le bac à douche d’une location ? Dites si l’humidité reste près du receveur ou atteint le local du dessous. La présence d’une trappe de visite facilite le contrôle de la bonde.",
+    "serrurerie": "La poignée de la porte-fenêtre ne verrouille plus la terrasse ? Précisez si le battant est coulissant ou ouvrant et si la poignée tourne entièrement. Les pièces de verrouillage dépendent du profil de la menuiserie.",
+    "chauffage": "Le sèche-serviettes ne chauffe plus alors que le reste du logement fonctionne ? Indiquez s’il est électrique, relié au chauffage central ou mixte. Relevez le voyant et le mode affiché sur la commande.",
+    "titres": {
+      "plomberie": "Fuite de douche",
+      "serrurerie": "Porte-fenêtre",
+      "chauffage": "Sèche-serviettes"
+    }
+  },
+  "plombier-a-perols": {
+    "nom": "Pérols",
+    "loc": "à Pérols",
+    "urls": [
+      "plombier-a-perols",
+      "serrurier-a-perols"
+    ],
+    "home": "À Pérols, distinguez le village d’une intervention près du parc des expositions. Pour un local accueillant du public, précisez la porte de service et les plages d’accès autorisées.",
+    "plomberie": "Un robinet temporisé ne s’arrête plus ? Indiquez la marque visible sur le bouton et si d’autres lavabos du même bloc fonctionnent normalement. Le remplacement de la cartouche peut être chiffré séparément du corps du robinet.",
+    "serrurerie": "La sortie d’un local ne se referme plus après le passage ? Décrivez la course du ferme-porte et le contact entre le pêne et la gâche. Précisez la présence d’une barre antipanique pour identifier la quincaillerie adaptée.",
+    "chauffage": "Une salle reste froide malgré la programmation de l’événement ? Signalez l’heure prévue d’occupation et les zones encore en température. Une commande commune à plusieurs salles peut modifier le démarrage attendu.",
+    "titres": {
+      "plomberie": "Robinet temporisé",
+      "serrurerie": "Ferme-porte",
+      "chauffage": "Régulation de salle"
+    }
+  },
+  "plombier-a-port-camargue": {
+    "nom": "Port Camargue",
+    "loc": "à Port Camargue",
+    "urls": [
+      "plombier-a-port-camargue",
+      "serrurier-a-port-camargue"
+    ],
+    "home": "À Port Camargue, précisez le nom de la marina, le quai et le chemin d’accès côté terre. Distinguez une intervention dans le logement d’une demande concernant un équipement du ponton.",
+    "plomberie": "Le point d’eau de la terrasse fuit vers le quai ? Indiquez si l’alimentation dépend du compteur du logement ou d’une borne collective. L’identification du départ permet de savoir qui peut en autoriser la coupure.",
+    "serrurerie": "Le portillon côté quai est coincé ? Dites si le logement reste accessible depuis le parking et si le verrou se manipule des deux côtés. L’accès par la terrasse peut permettre de travailler sur la face intérieure.",
+    "chauffage": "La résidence reste en mode hors gel à votre arrivée ? Indiquez si le programmateur affiche encore une date de retour ou un ordre externe. Le contrôle de la commande précède celui des différents appareils.",
+    "titres": {
+      "plomberie": "Arrivée d’eau",
+      "serrurerie": "Portillon de quai",
+      "chauffage": "Mode hors gel"
+    }
+  },
+  "plombier-a-saint-clement-de-riviere": {
+    "nom": "Saint-Clément-de-Rivière",
+    "loc": "à Saint-Clément-de-Rivière",
+    "urls": [
+      "plombier-a-saint-clement-de-riviere",
+      "serrurier-a-saint-clement-de-riviere"
+    ],
+    "home": "À Saint-Clément-de-Rivière, une voie d’accès peut se prolonger jusqu’à plusieurs villas. Donnez le numéro du portail et précisez où se situe le local technique par rapport à l’entrée.",
+    "plomberie": "Une zone du jardin reste humide près du local technique ? Décrivez les réseaux qui se croisent à cet endroit, notamment eau domestique, arrosage ou remplissage de piscine. Le repérage évite de rechercher la fuite sur le mauvais circuit.",
+    "serrurerie": "Le portillon ne s’ouvre plus depuis l’interphone ? Précisez si la clé mécanique fonctionne toujours et si la gâche émet un son. Le défaut peut concerner l’alimentation de la gâche ou l’alignement du battant.",
+    "chauffage": "Deux ailes de la maison n’atteignent plus la même température ? Indiquez le nombre de thermostats et les zones qu’ils commandent. Une comparaison des demandes aide à repérer le circuit qui ne réagit plus.",
+    "titres": {
+      "plomberie": "Fuite enterrée",
+      "serrurerie": "Gâche électrique",
+      "chauffage": "Chauffage multizone"
+    }
+  },
+  "plombier-a-saint-georges-d-orques": {
+    "nom": "Saint-Georges-d’Orques",
+    "loc": "à Saint-Georges-d’Orques",
+    "urls": [
+      "plombier-a-saint-georges-d-orques",
+      "serrurier-a-saint-georges-d-orques"
+    ],
+    "home": "À Saint-Georges-d’Orques, pour une maison donnant à la fois sur une rue et sur une cour, indiquez quelle entrée permet d’atteindre directement le garage ou la pièce concernée.",
+    "plomberie": "Une fuite apparaît derrière un meuble de cuisine fixé au mur ? Donnez la position de l’évier et des appareils voisins. Une photo des passages de tuyaux dans le meuble aide à prévoir un accès limité à la zone humide.",
+    "serrurerie": "Le cylindre tourne mais la porte à deux vantaux reste bloquée ? Signalez les verrous haut et bas du second battant. Une déformation du vantail fixe peut empêcher le verrou principal de se dégager.",
+    "chauffage": "Un ancien radiateur fuit au raccord après la remise en chauffe ? Précisez si la trace vient du robinet, du raccord inférieur ou entre deux éléments. Chaque emplacement implique des pièces et un temps de dépose différents.",
+    "titres": {
+      "plomberie": "Fuite en cuisine",
+      "serrurerie": "Porte à deux vantaux",
+      "chauffage": "Fuite de radiateur"
+    }
+  },
+  "plombier-a-saint-jean-de-vedas": {
+    "nom": "Saint-Jean-de-Védas",
+    "loc": "à Saint-Jean-de-Védas",
+    "urls": [
+      "plombier-a-saint-jean-de-vedas",
+      "serrurier-a-saint-jean-de-vedas"
+    ],
+    "home": "À Saint-Jean-de-Védas, pour un dépannage à Roque-Fraïsse ou dans la zone de la Lauze, donnez la résidence ou l’enseigne. Si la rue comporte plusieurs accès, précisez le portail de livraison.",
+    "plomberie": "Un dégât des eaux commence dans un local de stockage ? Distinguez les conduites visibles en hauteur des arrivées qui longent le sol. Précisez si la zone humide est accessible ou si du matériel doit être déplacé avant la recherche.",
+    "serrurerie": "Le verrou d’une réserve est endommagé après un choc ? Indiquez si le cadre a bougé et si la porte peut encore s’appuyer à plat. Le serrurier pourra distinguer le redressement du support du remplacement de la serrure.",
+    "chauffage": "La partie accueil chauffe mais pas les bureaux à l’arrière ? Indiquez si les deux zones suivent la même programmation et si les portes restent ouvertes pendant l’activité. L’écart peut être lié à la répartition des émetteurs.",
+    "titres": {
+      "plomberie": "Dégât des eaux",
+      "serrurerie": "Verrou de réserve",
+      "chauffage": "Chauffage de bureaux"
+    }
+  },
+  "plombier-a-sete": {
+    "nom": "Sète",
+    "loc": "à Sète",
+    "urls": [
+      "plombier-a-sete",
+      "serrurier-a-sete"
+    ],
+    "home": "À Sète, précisez le quai, le quartier ou le versant du mont Saint-Clair. Si la maison est desservie par un escalier, indiquez depuis quelle rue le trajet avec les outils est le plus court.",
+    "plomberie": "Le débit chute quand deux robinets fonctionnent ensemble ? Relevez les niveaux concernés et précisez si le défaut touche aussi l’eau froide. Dans une maison sur plusieurs paliers, le point d’entrée du réseau est un repère utile pour les mesures.",
+    "serrurerie": "La porte d’entrée s’ouvre sur un escalier extérieur étroit ? Indiquez le sens d’ouverture et la largeur du palier. En cas de serrure bloquée, ces éléments permettent de prévoir la place disponible pour intervenir.",
+    "chauffage": "Le remplacement d’une chaudière implique un accès par des marches ? Donnez les dimensions de l’appareil, les virages de l’escalier et la largeur du portillon. Le devis peut ainsi distinguer la manutention de la pose et des raccordements.",
+    "titres": {
+      "plomberie": "Contrôle de débit",
+      "serrurerie": "Porte sur palier",
+      "chauffage": "Pose de chaudière"
+    }
+  },
+  "plombier-a-vendargues": {
+    "nom": "Vendargues",
+    "loc": "à Vendargues",
+    "urls": [
+      "plombier-a-vendargues",
+      "serrurier-a-vendargues"
+    ],
+    "home": "À Vendargues, distinguez le centre du village d’un site d’activité. Pour une intervention dans un entrepôt, donnez le numéro de cellule et l’accès réservé aux prestataires.",
+    "plomberie": "Une fuite se manifeste uniquement pendant le nettoyage du local ? Dites si l’eau apparaît à la mise en pression du flexible ou lorsque le sol se vide. Cela distingue le réseau d’alimentation du caniveau d’évacuation.",
+    "serrurerie": "La poignée de la porte de service a du jeu après des passages répétés ? Précisez si les vis de la plaque se desserrent ou si le battant ne reste plus fermé. Le besoin peut porter sur la fixation seule ou sur le coffre.",
+    "chauffage": "Le chauffage du vestiaire démarre trop tard pour la prise de poste ? Notez les jours concernés et l’écart entre la mise en route réelle et l’horaire programmé. Un calendrier hebdomadaire peut expliquer un défaut limité au lundi.",
+    "titres": {
+      "plomberie": "Évacuation de local",
+      "serrurerie": "Porte de service",
+      "chauffage": "Programmateur"
+    }
+  },
+  "plombier-a-castelnau-le-lez": {
+    "nom": "Castelnau-le-Lez",
+    "loc": "à Castelnau-le-Lez",
+    "urls": [
+      "plombier-a-castelnau-le-lez",
+      "serrurier-a-castelnau-le-lez"
+    ],
+    "home": "À Castelnau-le-Lez, indiquez si le rendez-vous se situe dans le vieux village ou le long de l’avenue de l’Europe. Pour une résidence traversante, précisez la rue de l’entrée piétonne.",
+    "plomberie": "Une odeur persiste près du lavabo malgré un écoulement normal ? Précisez si elle suit la vidange de la douche ou une longue période d’absence. Le plombier peut contrôler la garde d’eau du siphon et la ventilation du réseau.",
+    "serrurerie": "Le verrouillage de la porte blindée s’arrête à mi-course ? Indiquez le nombre de tours habituel et le moment où la résistance apparaît. La marque visible sur la clé ou la tranche aide à identifier les pièces compatibles.",
+    "chauffage": "Un thermostat neuf ne déclenche pas la chaudière ? Précisez la date du changement, les références des deux appareils et la présence d’un récepteur sans fil. La compatibilité de la commande fait partie du diagnostic.",
+    "titres": {
+      "plomberie": "Siphon et odeurs",
+      "serrurerie": "Porte blindée",
+      "chauffage": "Thermostat sans fil"
+    }
+  }
+}

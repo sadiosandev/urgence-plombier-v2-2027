@@ -1,0 +1,16 @@
+nav.navbar.navbar-expand-md.navbar-light.navbar-laravel {
+    background: #ececec;
+}
+#ville_child_input_container{
+    display: none;
+}
+section.dynamical {
+    padding: 15px;
+    background: #ececec;
+    margin: 15px;
+}
+
+.row.dt-row {
+    display: flex;
+    align-items: center;
+}
