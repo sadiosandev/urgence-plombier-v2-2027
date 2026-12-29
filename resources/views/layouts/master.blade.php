@@ -5,7 +5,7 @@
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="Plombier Montpellier et Serrurier Montpellier 7j/7 et 24h/24 - Notes : 4,6/5. Artisan Plombier ou Serrurier Montpellier au 07.78.88.53.68, chez vous en moins 30min.">
+        <meta name="description" content="Urgence Plombier Montpellier et Serrurier Montpellier 7j/7 et 24h/24 - Notes : 4,6/5. Artisan Plombier ou Serrurier Montpellier au 06 46 21 75 92, chez vous en moins 30min.">
         <meta name="keywords" content="plombier montpellier, plomberie montpellier, dépannage plomberie, installation plomberie, entreprise de plomberie, serrurier montpellier, dépannage serrure, installation serrure, entreprise de serrurerie">
         <meta name="author" content="Sadio SANGHARE Analyste & Développeur Fullstack web/mobile/api">
         <meta name="csrf-token" content="{{ csrf_token() }}" />
