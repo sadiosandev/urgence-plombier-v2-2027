@@ -83,7 +83,6 @@
         <script type="text/javascript" src="/js/smoothscroll.min.js"></script>
         <script src="{{ asset('js/jquery.toast.min.js') }}"></script>
         <script src="https://cdn.jsdelivr.net/npm/lozad/dist/lozad.min.js"></script>
-        <script src="https://maps.googleapis.com/maps/api/js?v=3.exp&key=AIzaSyBxm-IN3qI_2erMlbYlyIbtg-9M4F9xg0w&libraries=places"></script>
         <script src="/js/main.js"></script>
         <!-- css3-mediaqueries.js for IE8 or older -->
         <!--[if lt IE 9]>
@@ -93,22 +92,6 @@
         <script>
             new WOW().init();
         </script>
-        <!-- <script>
-              function initMap() {
-                var uluru = {lat: 43.618321, lng: 3.846651};
-                var map = new google.maps.Map(document.getElementById('map-canvas'), {
-                  zoom: 15,
-                  center: uluru
-                });
-                var marker = new google.maps.Marker({
-                  position: uluru,
-                  map: map
-                });
-              }
-        </script> -->
-        <!-- <script async defer
-            src="https://maps.googleapis.com/maps/api/js?key=AIzaSyAqMB8qsuAJ_ow_LesBOzZ-VtOiIBz1ESM&callback=initMap">
-        </script> -->
 
         <!-- Global site tag (gtag.js) - Google Analytics -->
         <script async src="https://www.googletagmanager.com/gtag/js?id=UA-222809245-1"></script>
